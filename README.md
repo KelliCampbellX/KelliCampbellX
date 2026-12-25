@@ -1,16 +1,17 @@
-## Hi there 👋
+# Sup, I'm KelliCampbellX
 
-<!--
-**KelliCampbellX/KelliCampbellX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer who is into cooking and music
 
-Here are some ideas to get you started:
+**Daily drivers:** TypeScript & React, C++ & Python, Python, Go & Rust, C++, Rust & Linux, SQL, JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 🎯 Interested in performance and databases
+- 🔭 Currently building a weekend experiment
+- 🌱 Learning Indonesian and Serbian
+
+### What I'm up to
+
+- 🧪 Exploring debugging
+- 🔨 Building a data pipeline
+- 📚 Learning OCaml and Go
